@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "wfcd-1.1276.74-20261220",
+  "catalogVersion": "wfcd-1.1276.74-20261221",
   "minAppVersion": "0.6.2",
   "files": {
     "tradeable-catalog.json": {
-      "sha256": "5977071a6e8bc13cc0837bd3785d20878a18c86fe7c58c26b23808d852b66ee7",
+      "sha256": "3ac783423e4e3f6584811da3fe34488acad78a1711faf4187da06fa595a8f490",
       "url": "https://raw.githubusercontent.com/Naoriii/lotus-relic-lens-data/main/latest/tradeable-catalog.json"
     },
     "relic-catalog.json": {
-      "sha256": "760047e82e19c78d967dd1f1ba47b4329d47cac10d90febf6a7ef2e8e47efc92",
+      "sha256": "6a2cffca7081946afa9f513ee94d3bc894f69b45c01347f16f9c35a50731d61c",
       "url": "https://raw.githubusercontent.com/Naoriii/lotus-relic-lens-data/main/latest/relic-catalog.json"
     }
   }
